@@ -1,0 +1,23 @@
+:root{--ink:#21402f;--sub:#506655;--leaf:#2f7048;--rose:#a83e58;--line:#d5dfcf}
+*{box-sizing:border-box}
+body{margin:0;background:#f8f6ec;color:var(--ink);font:16px/1.95 "Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;line-break:strict}
+header{background:linear-gradient(160deg,#f8f6ec,#dce8d3)}
+header>div,main,footer>div{max-width:760px;margin:auto;padding:0 22px}
+header>div{display:flex;align-items:center;gap:16px;padding-top:26px;padding-bottom:26px;flex-wrap:wrap}
+header img{width:64px;height:64px}
+.name{font:600 25px/1.3 "Hiragino Mincho ProN","Noto Serif JP","Yu Mincho",serif;color:var(--ink);text-decoration:none}
+.name small{display:block;font:13px/1.6 "Hiragino Sans",sans-serif;color:var(--sub)}
+nav{margin-left:auto;display:flex;gap:18px;font-size:14px}
+a{color:var(--leaf)} nav a{padding:8px 0} nav a[aria-current]{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:2px solid var(--rose)}
+a:focus-visible,summary:focus-visible{outline:3px solid #8fbf9c;outline-offset:3px}
+h1,h2{font-family:"Hiragino Mincho ProN","Noto Serif JP","Yu Mincho",serif;font-weight:600;line-height:1.5}
+h1{font-size:29px;margin:42px 0 10px} h2{font-size:21px;margin:44px 0 10px}
+p{margin:0 0 14px} ul{padding-left:1.3em;margin:0 0 14px} .sub{color:var(--sub);font-size:14px}
+.shot{width:100%;height:auto;border-radius:12px;margin:18px 0 0;display:block}
+.mail{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:16px 0}
+.mail b{font-size:18px;overflow-wrap:anywhere}
+.todo{background:#fde9a9;padding:2px 6px;border-radius:4px}
+details{border-bottom:1px solid var(--line)} summary{cursor:pointer;padding:13px 0;font-weight:600} details>div{padding:0 0 10px 1.1em}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.75;margin:0 0 14px} th,td{text-align:left;vertical-align:top;padding:12px 12px 12px 0;border-bottom:1px solid var(--line)} th{font-weight:600}
+footer{margin-top:60px;border-top:1px solid var(--line);font-size:13px;color:var(--sub)} footer>div{padding-top:18px;padding-bottom:32px}
+@media(max-width:600px){nav{margin-left:0;width:100%} h1{font-size:25px} table,tbody,tr,td{display:block} thead{display:none} tr{border-bottom:1px solid var(--line);padding:12px 0} td{border:0;padding:2px 0} td:first-child{font-weight:600} td[data-t]:before{content:attr(data-t) "：";color:var(--sub);font-size:13px}}
